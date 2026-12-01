@@ -18,7 +18,7 @@ decides, acts, and the screen updates in front of them.
 
 </div>
 
-> Submitted for **Aivoa.AI**'s Round 1 Technical Assessment — *AI-First CRM HCP Module: Log
+> Submitted for Technical Assessment — *AI-First CRM HCP Module: Log
 > Interaction Screen*.
 
 ---
