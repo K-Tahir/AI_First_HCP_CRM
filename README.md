@@ -1,6 +1,6 @@
 <div align="center">
 
-# AIVOA — AI-First CRM
+# AI-First CRM
 ### Healthcare Professional (HCP) Module · Log Interaction Screen
 
 **A CRM where the form fills itself.** The representative talks; a LangGraph agent listens,
